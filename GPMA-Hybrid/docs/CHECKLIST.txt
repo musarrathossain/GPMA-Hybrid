@@ -1,0 +1,6 @@
+Checklist before uploading to arXiv and GitHub:
+- [ ] Replace placeholders in thesis with actual numbers (throughput, latency, dataset sizes).
+- [ ] Add figure files (PNG/PDF) referenced in the LaTeX.
+- [ ] Confirm license and author metadata in both repo and manuscript.
+- [ ] If you include results, add a 'results' directory with raw logs and scripts to reproduce.
+- [ ] Add a TODO in code for implementing full PMA rebalancing and BFS evaluation.

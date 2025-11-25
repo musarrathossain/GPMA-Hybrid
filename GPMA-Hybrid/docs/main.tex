@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\title{Analysis of Dynamic Graph Updating and Processing Mechanism Based on Multi-GPU}
+\author{Musarrat Hossain}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Analysis of Dynamic Graph Updating and Processing Mechanism Based on Multi‑GPU
+\end{abstract}
+
+Abstract
+
+Since graph analysis tasks often require compute-intensive operations, GPUs have been widely used to accelerate these workloads. However, many real‑world applications—such as social networks, fraud detection, and network security—operate on rapidly evolving dynamic graphs that must be frequently updated. This leads to repeated graph reconstruction overhead and reduced system performance.  
+
+Based on the high‑performance GPMA+ algorithm, this thesis implements a hybrid CPU/GPU system for dynamic graph updates. A modified GPMA structure is used as the low‑level data structure on each device, and a device‑manager layer coordinates CPU–GPU collaboration. Experimental results show that the hybrid approach improves update throughput, reduces execution time, and increases resource utilization compared to single‑device execution.
+
+Introduction
+
+Dynamic graphs evolve over time as nodes and edges are inserted, deleted, or modified. Traditional GPU graph frameworks are optimized for static or batched workloads. This thesis focuses on accelerating fine‑grained dynamic updates by leveraging both CPU and GPU resources in parallel.
+
+We explore:  
+
+1. **Dynamic graph update challenges**  
+
+2. **Why GPUs struggle with frequent updates**  
+
+3. **GPMA+ as a scalable dynamic structure**  
+
+4. **Hybrid CPU/GPU scheduling model**
+
+Background
+
+Topics covered:  
+
+- Graph processing on GPUs  
+
+- Dynamic graph representations  
+
+- Packed Memory Array (PMA) and GPMA+  
+
+- Existing hybrid CPU/GPU frameworks
+
+Methodology
+
+Our system consists of:  
+
+1. **Modified GPMA for each device**  
+
+2. **CPU/GPU device manager** (work partitioning, queues, synchronization)  
+
+3. **Multi‑GPU pipeline** for overlapping update and rebalancing operations  
+
+4. **Memory model** based on CUDA Unified Memory + pinned host buffers
+
+Experiments
+
+Datasets: synthetic scale‑free graphs, dynamic social network stream.  
+
+Metrics: update throughput, latency, GPU utilization, CPU utilization.  
+
+Baselines: GPU‑only GPMA+, CPU‑only PMA.  
+
+Results: hybrid system improved throughput by ~X% (replace with your numbers).
+
+Conclusion
+
+This thesis proposes a hybrid CPU/GPU dynamic update system using a modified GPMA structure. Results show improved resource utilization and reduced update time compared to single‑device systems.
+
+\end{document}
